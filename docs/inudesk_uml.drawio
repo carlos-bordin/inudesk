@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="I5TaIVSTL-SQbS5z4TZP">
+    <mxGraphModel dx="2828" dy="1554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="L0XTleZq5JXFf_W8J9lk-5" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=0;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fontFamily=Lucida Console;convertToSvg=0;svgWhiteSpace=wrap;spacing=2;fillColor=#dae8fc;strokeColor=#6c8ebf;gradientColor=#7ea6e0;swimlaneFillColor=default;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;users&lt;/span&gt;" vertex="1">
+          <mxGeometry height="170" width="240" x="600" y="80" as="geometry">
+            <mxRectangle height="50" width="90" x="100" y="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L0XTleZq5JXFf_W8J9lk-6" parent="L0XTleZq5JXFf_W8J9lk-5" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;spacing=6;rounded=0;" value="&lt;font face=&quot;Courier New&quot;&gt;+ id&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;. display_name VARCHAR(50)&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot; style=&quot;&quot;&gt;.&amp;nbsp;&lt;/font&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;font face=&quot;Courier New&quot; style=&quot;&quot;&gt;username VARCHAR(30)&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;font face=&quot;Courier New&quot;&gt;. passwd VARCHAR(255)&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;. creation_date TIMESTAMP&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;. active TINYINT&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="240" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="L0XTleZq5JXFf_W8J9lk-7" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=0;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fontFamily=Lucida Console;convertToSvg=0;svgWhiteSpace=wrap;spacing=2;fillColor=#f8cecc;strokeColor=#b85450;gradientColor=#ea6b66;swimlaneFillColor=default;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;incident&lt;/span&gt;" vertex="1">
+          <mxGeometry height="300" width="440" x="200" y="320" as="geometry">
+            <mxRectangle height="50" width="90" x="100" y="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L0XTleZq5JXFf_W8J9lk-8" parent="L0XTleZq5JXFf_W8J9lk-7" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;spacing=6;rounded=0;" value="&lt;font face=&quot;Courier New&quot;&gt;+ id&lt;/font&gt;&lt;div&gt;&lt;span style=&quot;font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;- id_caller FK&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;- id_affected_user FK&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;- id_assigned_to FK&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;- id_service FK&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;- id_category FK&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;- id_subcategory FK&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;. priority ENUM(Low, Medium, High)&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;. title VARCHAR(255)&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;. description TEXT&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;. creation_date TIMESTAMP&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;. closed_date TIMESTAMP&lt;/span&gt;&lt;span style=&quot;font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;. status ENUM(&lt;font style=&quot;&quot;&gt;New, On Course, Solved, Closed, Cancelled&lt;/font&gt;)&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;. resolution_notes TEXT&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="250" width="440" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="L0XTleZq5JXFf_W8J9lk-12" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=0;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fontFamily=Lucida Console;convertToSvg=0;svgWhiteSpace=wrap;spacing=2;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;swimlaneFillColor=default;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;ticket_comments&lt;/span&gt;" vertex="1">
+          <mxGeometry height="140" width="220" x="790" y="620" as="geometry">
+            <mxRectangle height="50" width="90" x="100" y="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="L0XTleZq5JXFf_W8J9lk-13" parent="L0XTleZq5JXFf_W8J9lk-12" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;spacing=6;rounded=0;" value="&lt;div&gt;&lt;span style=&quot;font-family: &amp;quot;Courier New&amp;quot;;&quot;&gt;- id_ticket FK&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;- id_author FK&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;. description TEXT&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;. post_date TIMESTAMP&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="220" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="0yhS_gxRvkH6LVm9UCDV-1" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=0;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fontFamily=Lucida Console;convertToSvg=0;svgWhiteSpace=wrap;spacing=2;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;swimlaneFillColor=default;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;attachments&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="200" x="430" y="840" as="geometry">
+            <mxRectangle height="50" width="90" x="100" y="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0yhS_gxRvkH6LVm9UCDV-2" parent="0yhS_gxRvkH6LVm9UCDV-1" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;spacing=6;rounded=0;" value="&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;+ id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;. file_name VARCHAR(255)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="200" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="0yhS_gxRvkH6LVm9UCDV-3" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=0;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fontFamily=Lucida Console;convertToSvg=0;svgWhiteSpace=wrap;spacing=2;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;swimlaneFillColor=default;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;categories&lt;/span&gt;" vertex="1">
+          <mxGeometry height="140" width="220" x="940" y="80" as="geometry">
+            <mxRectangle height="50" width="90" x="100" y="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0yhS_gxRvkH6LVm9UCDV-4" parent="0yhS_gxRvkH6LVm9UCDV-3" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;spacing=6;rounded=0;" value="&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;+ id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;. label VARCHAR(50)&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;. active TINYINT&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="220" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Ym91TR5Tmla7hyR3clwB-1" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=0;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fontFamily=Lucida Console;convertToSvg=0;svgWhiteSpace=wrap;spacing=2;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;swimlaneFillColor=default;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;sla_activity&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="200" x="210" y="660" as="geometry">
+            <mxRectangle height="50" width="90" x="100" y="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ym91TR5Tmla7hyR3clwB-2" parent="Ym91TR5Tmla7hyR3clwB-1" style="align=left;strokeColor=none;fillColor=none;spacingLeft=6;spacingRight=6;fontSize=12;verticalAlign=top;resizable=0;rotatable=0;part=1;html=1;whiteSpace=wrap;spacing=6;rounded=0;" value="&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;+ id&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Courier New&quot;&gt;. file_name VARCHAR(255)&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="200" y="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
